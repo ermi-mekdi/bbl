@@ -94,11 +94,20 @@ async function dChapter(targetId, path) {
       const ref = Array.isArray(entry.ref) && entry.ref.length
         ? `<strong onclick="oV(${JSON.stringify(entry.ref).replace(/"/g, "&quot;")})">📕</strong>`
         : "";
-      const htb = Array.isArray(entry.htb) && entry.htb.length
-        ? `<strong onclick="oHtb(${JSON.stringify(entry.htb).replace(/"/g, "&quot;")})" class="ntb" >ካት</strong>`
-        : ""
+      const htbIds = Array.isArray(entry.htb) && entry.htb.length
+        ? JSON.stringify(entry.htb).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
+        : "";
+      const htbEntryId = typeof entry.id === "string"
+        ? JSON.stringify(entry.id).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
+        : "";
+      const htb = htbIds && htbEntryId
+        ? `<strong onclick="oHtb(${htbIds}, ${htbEntryId})" class="ntb">ካት</strong>`
+        : "";
+      const rowId = typeof entry.id === "string"
+        ? entry.id.replace(/&/g, "&amp;").replace(/"/g, "&quot;")
+        : "";
       
-      return `<div class="verse-row">
+      return `<div class="verse-row" id="${rowId}">
             <span class="number">${entry.nn}</span>
             ${entry.d}
             ${ref}
@@ -239,7 +248,7 @@ async function oV(r) {
   versN(verses);
 }
 
-async function oHtb(r) {
+async function oHtb(r, m) {
   if (!Array.isArray(r)) {
     console.warn("HTB: expected an array of verse ids, got:", r);
     return;
@@ -276,7 +285,7 @@ async function oHtb(r) {
     return;
   }
 
-  vHtb(verses);
+  ovHtb(verses, m);
 }
 
 function vHtb(t) {
@@ -303,6 +312,34 @@ function vHtb(t) {
     ${tq}
     <button class="xbtn" onclick="de()">Close</button>
     `;
+}
+function ovHtb(t, r) {
+  const p = document.getElementById(r);
+  if (!p) {
+    console.warn("HTB: verse row not found:", r);
+    return;
+  }
+
+  const existing = p.querySelector(".htb-translation");
+  if (existing) {
+    existing.remove();
+    return;
+  }
+
+  const display = document.createElement("div");
+  display.className = "htb-translation";
+
+  const title = document.createElement("strong");
+  title.textContent = "ካልኣይ ትርጉም መጽሓፍ ቅዱስ";
+  display.appendChild(title);
+
+  for (const item of t) {
+    const verse = document.createElement("div");
+    verse.textContent = `${item.nn ?? ""} ${item.d ?? ""}`.trim();
+    display.appendChild(verse);
+  }
+
+  p.appendChild(display);
 }
 
 function versN(t) {

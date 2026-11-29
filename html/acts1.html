@@ -13,7 +13,7 @@
     <div class="bo" >
       <div class="topnav">
         <div class="selectChapter-wrapper">
-          <span class="next"> <a href="../index.html">መእተዊ </a> </span>
+          <span class="next"> <a href="./act.html">መእተዊ </a> </span>
           <span class="chapter"> ምዕራፍ</span>
           <button class="selectChapter-btn" onclick="toggleChapterMenu()">1 ▼</button>
           <span class="next"><a href="acts2.html" > ምዕራፍ 2</a></span>
@@ -48,7 +48,16 @@
             <a href="./acts27.html" class="selectChapter-item">27</a>
             <a href="./acts28.html" class="selectChapter-item">28</a>            
           </div>
-        </div>        
+        </div>
+        <span>
+        <select>
+        <button>
+          <selectedcontent></selectedcontent>
+        </button>
+        <option value="ቀት" onclick="dChapter('js-act1', 'act.1')">ቀዳማይ ትርጉም</option>
+        <option value="ሓት" onclick="oChapterHTB('js-act1', 'act.1')">ካልኣይ ትርጉም</option>        
+      </select>
+      </span>        
         <span id="dark-mode" onclick="dayNight()">&#9728;</span>
       </div>          
          

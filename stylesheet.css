@@ -280,6 +280,11 @@ u {
   margin-top: 5px;
   margin-left: 6px;
 }
+.htb-translation {
+  margin: 6px 0 6px 12px;
+  padding: 6px 10px;
+  border-left: 3px solid #49c5d6;
+}
 .cpyr{
   background-color: #8e8c879f;
   color: #333232;
