@@ -94,10 +94,10 @@ async function dChapter(targetId, path) {
       const ref = Array.isArray(entry.ref) && entry.ref.length
         ? `<strong onclick="oV(${JSON.stringify(entry.ref).replace(/"/g, "&quot;")})">📕</strong>`
         : "";
-      const htbIds = Array.isArray(entry.htb) && entry.htb.length
+      const htbIds = Array.isArray(entry.htb) && entry.htb.length //
         ? JSON.stringify(entry.htb).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
         : "";
-      const htbEntryId = typeof entry.id === "string"
+      const htbEntryId = typeof entry.id === "string"// 
         ? JSON.stringify(entry.id).replace(/&/g, "&amp;").replace(/"/g, "&quot;")
         : "";
       const htb = htbIds && htbEntryId
@@ -335,7 +335,12 @@ function ovHtb(t, r) {
 
   for (const item of t) {
     const verse = document.createElement("div");
-    verse.textContent = `${item.nn ?? ""} ${item.d ?? ""}`.trim();
+    verse.append(document.createTextNode(`${item.nn ?? ""} `));
+
+    const content = document.createElement("template");
+    content.innerHTML = typeof item.d === "string" ? item.d : "";
+    verse.append(content.content.cloneNode(true));
+
     display.appendChild(verse);
   }
 
