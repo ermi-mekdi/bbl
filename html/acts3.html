@@ -46,29 +46,36 @@
             <a href="./acts27.html" class="selectChapter-item">27</a>
             <a href="./acts28.html" class="selectChapter-item">28</a>            
           </div>
-        </div>        
+        </div>
+        <span>
+        <select>
+        <button>
+          <selectedcontent></selectedcontent>
+        </button>
+        <option value="ቀት" onclick="dChapter('js-act3', 'act.3')">ቀዳማይ ትርጉም</option>
+        <option value="ሓት" onclick="oChapterHTB('js-act3', 'act.3')">ካላኣይ ትርጉም</option>        
+      </select>
+      </span>        
         <span id="dark-mode" onclick="dayNight()">&#9728;</span>
       </div>
-    
-      <h2 class="sub-chapter" >ብስም የሱስ ዝሓወየ ልሙስ</h2>
-      <div id="js-act3a"></div>
       
-    <h2 class="sub-chapter" >ጴጥሮስ ኣብ ቤት መቕደስ ከም ዝተዛረበ</h2>
-    <div id="js-act3b"></div>
-    
+      <div id="js-act3"></div>
+
+          
     <div class="topnav">
         <span class="next"><a href="./acts2.html" > ምዕራፍ 2</a></span>
         <span class="chapter">ምዕራፍ 3</span>  
         <span class="next"><a href="acts4.html" > ምዕራፍ 4</a></span>
       </div>
-      <div class="cpyr">እዚ ጥረ (ዘይተመስርሐ) ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
+      <div class="cpyr">እዚ ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
 </div>
    
+    <script src="../new.js"></script>
     <script src="../script.js"></script>
     <script>
       window.addEventListener('DOMContentLoaded', function () {
-        dH('js-act3a', ['n.act.c3.v1','n.act.c3.v2','n.act.c3.v3','n.act.c3.v4','n.act.c3.v5','n.act.c3.v6','n.act.c3.v7','n.act.c3.v8','n.act.c3.v9','n.act.c3.v10']);
-        dH('js-act3b', ['n.act.c3.v11','n.act.c3.v12','n.act.c3.v13','n.act.c3.v14','n.act.c3.v15','n.act.c3.v16','n.act.c3.v17','n.act.c3.v18','n.act.c3.v19','n.act.c3.v20','n.act.c3.v21','n.act.c3.v22','n.act.c3.v23','n.act.c3.v24','n.act.c3.v25','n.act.c3.v26']);});
+        dChapter('js-act3', 'act.3');
+      });
     </script>
   </body>
 </html>

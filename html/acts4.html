@@ -47,33 +47,36 @@
             <a href="./acts27.html" class="selectChapter-item">27</a>
             <a href="./acts28.html" class="selectChapter-item">28</a>            
           </div>
-        </div>        
+        </div>
+        <span>
+        <select>
+        <button>
+          <selectedcontent></selectedcontent>
+        </button>
+        <option value="ቀት" onclick="dChapter('js-act4', 'act.4')">ቀዳማይ ትርጉም</option>
+        <option value="ሓት" onclick="oChapterHTB('js-act4', 'act.4')">ካላኣይ ትርጉም</option>        
+      </select>
+      </span>       
         <span id="dark-mode" onclick="dayNight()">&#9728;</span>
-      </div>
+      </div>      
       
-      <h2 class="sub-chapter" >ጴጥሮስን ዮሃንስን ኣብ መጋባእያ ከም ዝቐረቡ</h2>
-      <div id="js-act4a"></div>      
+      <div id="js-act4"></div>      
     
-      <h2 class="sub-chapter" >ሃዋርያት ትብዓት ክወሃቦም ከም ዝጸለዩ</h2>
-      <div id="js-act4b"></div>      
-     
-      <h2 class="sub-chapter" >ማሕበራዊ ናብራ ክርስትያን</h2>
-      <div id="js-act4c"></div>
-      
+           
      <div class="topnav">
         <span class="next"><a href="./acts3.html"> ምዕራፍ 3</a></span>
         <span class="chapter">ምዕራፍ 4</span>
         <span class="next"><a href="acts5.html"> ምዕራፍ 5</a></span>
       </div>
-      <div class="cpyr">እዚ ጥረ (ዘይተመስርሐ) ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
+      <div class="cpyr">እዚ ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
      
     </div>
+    <script src="../new.js"></script>
     <script src="../script.js"></script>
     <script>
       window.addEventListener('DOMContentLoaded', function () {
-        dH('js-act4a', ['n.act.c4.v1','n.act.c4.v2','n.act.c4.v3','n.act.c4.v4','n.act.c4.v5','n.act.c4.v6','n.act.c4.v7','n.act.c4.v8','n.act.c4.v9','n.act.c4.v10','n.act.c4.v11','n.act.c4.v12','n.act.c4.v13','n.act.c4.v14','n.act.c4.v15','n.act.c4.v16','n.act.c4.v17','n.act.c4.v18','n.act.c4.v19','n.act.c4.v20','n.act.c4.v21','n.act.c4.v22']);
-        dH('js-act4b', ['n.act.c4.v23','n.act.c4.v24','n.act.c4.v25','n.act.c4.v26','n.act.c4.v27','n.act.c4.v28','n.act.c4.v29','n.act.c4.v30','n.act.c4.v31']);
-        dH('js-act4c', ['n.act.c4.v32','n.act.c4.v33','n.act.c4.v34','n.act.c4.v35','n.act.c4.v36','n.act.c4.v37']);});
+        dChapter('js-act4', 'act.4');
+      });
     </script>
   </body>
 </html>

@@ -660,10 +660,10 @@
     "nameE2": "Barnabas",
     "nameM2": "ወዲ ምጽንናዕ",
     "vers": [
-      "n.act.c11.v23",
-      "n.act.c4.v35",
-      "n.act.c4.v36",
-      "n.act.c11.v23"
+      "act11v23",
+      "act4v35",
+      "act4v36",
+      "act11v23"
     ],
     "title": [
       "ሃዋርያ"
@@ -671,7 +671,9 @@
     "adres": [
       "ዓዱ ቆጵሮስ"
     ],
-    "info": [],
+    "info": [
+      "ካብ ዓሌት ሌዊ"
+    ],
     "man": true
   },
   {
