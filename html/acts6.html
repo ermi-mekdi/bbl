@@ -46,15 +46,21 @@
             <a href="./acts27.html" class="selectChapter-item">27</a>
             <a href="./acts28.html" class="selectChapter-item">28</a>            
           </div>
-        </div>        
+        </div>
+          <span>
+            <select>
+              <button>
+                <selectedcontent></selectedcontent>
+              </button>
+              <option value="ቀት" onclick="dChapter('js-act6', 'act.6')">ቀዳማይ ትርጉም</option>
+              <option value="ሓት" onclick="oChapterHTB('js-act6', 'act.6')">ካላኣይ ትርጉም</option>        
+          </select>
+        </span>       
         <span id="dark-mode" onclick="dayNight()">&#9728;</span>
-      </div>
-      
-        <h2 class="sub-chapter">ሾብዓተ ዲያቆናት ከም ዝተመረጹ</h2>
-        <div id="js-act6a"></div>        
-      
-          <h2 class="sub-chapter">እስጢፋኖስ ከም ዝተታሕዘ</h2>
-          <div id="js-act6b"></div>
+      </div>      
+        
+        <div id="js-act6"></div>        
+        
         
       <div class="topnav">
         <span class="next"><a href="./acts5.html"> ምዕራፍ 5</a></span>
@@ -64,11 +70,12 @@
       <div class="cpyr">እዚ ጥረ (ዘይተመስርሐ) ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
       
     </div>
+    <script src="../new.js"></script>
     <script src="../script.js"></script>
     <script>
       window.addEventListener('DOMContentLoaded', function () {
-        dH('js-act6a', ['n.act.c6.v1','n.act.c6.v2','n.act.c6.v3','n.act.c6.v4','n.act.c6.v5','n.act.c6.v6','n.act.c6.v7']);
-        dH('js-act6b', ['n.act.c6.v8','n.act.c6.v9','n.act.c6.v10','n.act.c6.v11','n.act.c6.v12','n.act.c6.v13','n.act.c6.v14','n.act.c6.v15']);});
+        dChapter('js-act6', 'act.6');
+      });
     </script>
   </body>
 </html>
