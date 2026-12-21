@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ti">
+  <head>
+    <title>ግብረ ሃዋርያት</title>
+    <link rel="stylesheet" type="text/css" href="../stylesheet.css" />
+    <link rel="icon" type="image/x-icon" href="/assets/faviacts.jpg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+  </head>
+  <body>
+    <div class="bo">
+      <div class="topnav">
+        
+        </div><br>
+        ምዕራፍ
+        <span>
+          <select >
+            <button>
+            <selectedcontent></selectedcontent>
+            </button>
+            <option value="ቀት" onclick="dChapter('app', 'act.0')" class="selectChapter-item">መእተዊ</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.1')" class="selectChapter-item">1</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.2')" class="selectChapter-item">2</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.3')" class="selectChapter-item">3</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.4')" class="selectChapter-item">4</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.5')" class="selectChapter-item">5</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.6')" class="selectChapter-item">6</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.7')" class="selectChapter-item">7</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.8')" class="selectChapter-item">8</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.9')" class="selectChapter-item">9</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.10')" class="selectChapter-item">10</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.11')" class="selectChapter-item">11</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.12')" class="selectChapter-item">12</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.13')" class="selectChapter-item">13</option>
+            <option value="ቀት" onclick="dChapter('app', 'act.14')" class="selectChapter-item">14</option>
+                    
+          </select>
+        </span>
+               
+        <span id="dark-mode" onclick="dayNight()">&#9728;</span>
+      </div>      
+      
+      <div id="app"></div>      
+    
+           
+     
+      <div class="cpyr">እዚ ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
+     
+    </div>
+    <script src="../new.js"></script>
+    <script src="../script.js"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', function () {
+        dChapter('app', 'act.0');
+      });
+    </script>
+  </body>
+</html>
