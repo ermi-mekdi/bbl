@@ -384,8 +384,9 @@ function zanta(h, s){
     ? h
         .map((item) =>
           item && typeof item === "object"
+            
             ? item.c ?? item.b ?? item.n ?? item.d ?? ""
-            : item,
+           : item,
         )
         .join(" ")
     : "";
