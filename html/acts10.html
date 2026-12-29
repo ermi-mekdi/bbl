@@ -48,54 +48,33 @@
           <a href="./acts28.html" class="selectChapter-item">28</a>
         </div>
       </div>
+      <span>
+        <select>
+          <button>
+            <selectedcontent></selectedcontent>
+          </button>
+          <option value="ቀት" onclick="dChapter('js-act10', 'act.10')">ቀዳማይ ትርጉም</option>
+          <option value="ሓት" onclick="oChapterHTB('js-act10', 'act.10')">ካላኣይ ትርጉም</option>        
+        </select>
+      </span>
       <span id="dark-mode" onclick="dayNight()">&#9728;</span>
     </div>
-      <h2 class="sub-chapter">ጴጥሮስን ቆርኔሌዎስን</h2>
 
-      <div id="js-act10a"></div>        
-        
+      <div id="js-act10"></div>
 
-      <h2 class="sub-chapter">ጴጥሮስ ዝረኣዮ ራእይ</h2>
-
-      <h4><strong onclick="dZ(['n.act.b', 'n.act.c11.c'], ['n.act.c11.v1','n.act.c11.v2','n.act.c11.v4','n.act.c11.v5','n.act.c11.v6','n.act.c11.v7','n.act.c11.v8','n.act.c11.v9','n.act.c11.v10','n.act.c11.v11','n.act.c11.v12'])">( ግብረ ሃዋርያት 11፡1-12 )</strong></h4>
-
-      <div id="js-act10b"></div>
-
-
-      <h2 class="sub-chapter">ጴጥሮስ ኣብ እንዳ ቆርኔሌዎስ   </h2>
-
-      <div id="js-act10c"></div>       
-        
-        
-      <h2 class="sub-chapter"> ጴጥሮስ ዘስምዖ ስብከት</h2>
-
-      <div id="js-act10d"></div>
-        
-
-      <h2 class="sub-chapter">ኣህዛብ መንፈስ ቅዱስ ከም ዝተቐበሉ</h2>
-      
-      <h4><strong onclick="dZ(['n.act.b', 'n.act.c11.c'], ['n.act.c11.v13','n.act.c11.v15','n.act.c11.v16','n.act.c11.v17','n.act.c11.v18'])">   ( ግብረ ሃዋርያት 11፡13-18 )</strong></h4>
-
-        <div id="js-act10e"></div>
-
-        
-      </p>
       <div class="topnav">
         <span class="next"><a href="acts9.html"> ምዕራፍ 9</a></span>
         <span class="chapter">ምዕራፍ 10</span>
         <span class="next"><a href="acts11.html"> ምዕራፍ 11</a></span>
       </div>
-      <div class="cpyr">እዚ ጥረ (ዘይተመስርሐ) ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
+      <div class="cpyr">እዚ ዲጂታል መጽሓፍ ቅዱስ ካብ <a href="http://bible.geezexperience.com/tigrinya/home">GeezExperience.com</a> ዝተቐድሐ እዩ</div>
       
     </div>
-    <script src="../script.js"></script>
-    <script>
+    <script src="../new.js"></script>
+  <script src="../script.js"></script>
+  <script>
       window.addEventListener('DOMContentLoaded', function () {
-        dH('js-act10a', ['n.act.c10.v1','n.act.c10.v2','n.act.c10.v3','n.act.c10.v4','n.act.c10.v5','n.act.c10.v6','n.act.c10.v7','n.act.c10.v8']);
-        dH('js-act10b', ['n.act.c10.v9','n.act.c10.v10','n.act.c10.v11','n.act.c10.v12','n.act.c10.v13','n.act.c10.v14','n.act.c10.v15','n.act.c10.v16','n.act.c10.v17','n.act.c10.v18','n.act.c10.v19','n.act.c10.v20','n.act.c10.v21','n.act.c10.v22','n.act.c10.v23']);
-        dH('js-act10c', ['n.act.c10.v24','n.act.c10.v25','n.act.c10.v26','n.act.c10.v27','n.act.c10.v28', 'n.act.c10.v29', 'n.act.c10.v30','n.act.c10.v31','n.act.c10.v32','n.act.c10.v33']);
-        dH('js-act10d',['n.act.c10.v34','n.act.c10.v35','n.act.c10.v36','n.act.c10.v37','n.act.c10.v38','n.act.c10.v39','n.act.c10.v40','n.act.c10.v41','n.act.c10.v42','n.act.c10.v43']);
-        dH('js-act10e',['n.act.c10.v44','n.act.c10.v45','n.act.c10.v47','n.act.c10.v48']);
+        dChapter('js-act10', 'act.10');
       });
     </script>
   </body>
